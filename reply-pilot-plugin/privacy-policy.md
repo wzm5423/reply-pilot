@@ -1,6 +1,7 @@
 ---
 layout: default
 title: ReplyPilot Privacy Policy
+permalink: /reply-pilot-plugin/privacy-policy.html
 ---
 
 # ReplyPilot Privacy Policy
